@@ -2,5 +2,6 @@
   "document": "dpi-h-ra",
   "title": "DPI-H Reference Architecture (draft v1.0, public review)",
   "repo": "WorldHealthOrganization/smart-ra",
-  "site": "https://worldhealthorganization.github.io/smart-ra"
+  "site": "https://worldhealthorganization.github.io/smart-ra",
+  "milestone": "Public Comment Review"
 }
