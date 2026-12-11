@@ -4,7 +4,8 @@ title: 'DPI-H RA public review: intake, adjudication and publication of the revi
 status: in-progress
 type: epic
 created_at: 2026-10-04T20:11:54Z
-updated_at: 2026-10-26T10:10:00Z
+updated_at: 2026-12-11T16:40:00Z
+parent: dpi-h-ra-pcrv
 ---
 
 The DPI-H Reference Architecture (draft v1.0) went out for public comment, closing 6 September 2026. This is the work of receiving, adjudicating and incorporating the comments in this folio. Platform: folio-assistant `public-comment` skill (bean folio-assistant-v26p, issue litlfred/folio-assistant#197).
