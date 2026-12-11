@@ -1,0 +1,16 @@
+{
+  "$schema": "qa-reports-manifest/v1",
+  "key": "pr/277/0f1e56d491c356bcd94f6187d1b2a07282e51c36",
+  "source": "0f1e56d491c356bcd94f6187d1b2a07282e51c36",
+  "pr": 277,
+  "written_at": "2026-12-11T16:58:06.828Z",
+  "producer": {
+    "run": "https://github.com/litlfred/smart-ra/actions/runs/48830779828"
+  },
+  "roots": [
+    "test/results"
+  ],
+  "payloadTree": "a2cff74e3f4eb220e2fa961b6bb2b73378d6da17",
+  "files": 933,
+  "bytes": 27366631
+}
